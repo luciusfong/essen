@@ -75,9 +75,10 @@ zipalign android-sdk-platform-23 dalvik-exchange`); keep `android/essentials.key
 since updates must be signed with the same key.
 
 **Automatic builds (GitHub Actions):** every push to `main` and every pull request
-builds the APK and attaches it to the workflow run as an artifact. Pushing a tag
-that matches the app's `versionName`, e.g. `v1.7`, also creates a GitHub Release with
-the APK attached. One-time setup: add the keystore as a repository secret named
+builds the APK and attaches it to the workflow run as an artifact. Pushing a version
+tag, e.g. `v1.2` or `v1.2.3`, also creates a GitHub Release with the APK attached; the
+tag sets the app's version (versionName `1.2.3`, versionCode `10203`), so use
+increasing versions. One-time setup: add the keystore as a repository secret named
 `ANDROID_KEYSTORE_BASE64` (Settings → Secrets and variables → Actions), using the
 output of `base64 -w0 android/essentials.keystore`. Without that secret, branch
 builds use a throwaway key (they won't install over the released app) and tag

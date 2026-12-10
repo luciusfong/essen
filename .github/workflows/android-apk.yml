@@ -15,7 +15,7 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install Android build tools
         run: |
@@ -39,14 +39,22 @@ jobs:
             echo "::warning::ANDROID_KEYSTORE_BASE64 secret is not set; this APK is signed with a throwaway key and will not install over the released app."
           fi
 
-      - name: Check tag matches versionName
+      # The tag is the release version: v1.2 or v1.2.3 sets versionName to 1.2(.3)
+      # and versionCode to major*10000 + minor*100 + patch, so later tags always
+      # install as updates.
+      - name: Set app version from tag
         if: github.ref_type == 'tag'
         run: |
-          VERSION=$(sed -n 's/.*android:versionName="\([^"]*\)".*/\1/p' android/AndroidManifest.xml)
-          if [ "v$VERSION" != "$GITHUB_REF_NAME" ]; then
-            echo "::error::Tag $GITHUB_REF_NAME does not match versionName $VERSION in android/AndroidManifest.xml"
+          if ! [[ "$GITHUB_REF_NAME" =~ ^v([0-9]+)\.([0-9]+)(\.([0-9]+))?$ ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME is not a version like v1.2 or v1.2.3"
             exit 1
           fi
+          NAME="${GITHUB_REF_NAME#v}"
+          CODE=$(( BASH_REMATCH[1] * 10000 + BASH_REMATCH[2] * 100 + ${BASH_REMATCH[4]:-0} ))
+          sed -i -e "s/android:versionName=\"[^\"]*\"/android:versionName=\"$NAME\"/" \
+                 -e "s/android:versionCode=\"[^\"]*\"/android:versionCode=\"$CODE\"/" android/AndroidManifest.xml
+          echo "Building version $NAME (code $CODE)"
+          grep -E 'version(Name|Code)' android/AndroidManifest.xml
 
       - name: Build APK
         run: bash android/build_apk.sh
@@ -56,7 +64,7 @@ jobs:
         run: rm -f android/essentials.keystore
 
       - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: Essentials-Reader-apk
           path: Essentials-Reader.apk
