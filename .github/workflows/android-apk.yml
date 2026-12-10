@@ -64,7 +64,7 @@ jobs:
         run: rm -f android/essentials.keystore
 
       - name: Upload APK artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: Essentials-Reader-apk
           path: Essentials-Reader.apk
@@ -75,6 +75,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp Essentials-Reader.apk "Essentials-Reader-${GITHUB_REF_NAME}.apk"
-          gh release create "$GITHUB_REF_NAME" "Essentials-Reader-${GITHUB_REF_NAME}.apk" \
-            --repo "$GITHUB_REPOSITORY" --title "Essentials Reader $GITHUB_REF_NAME" --generate-notes
+          APK="Essentials-Reader-${GITHUB_REF_NAME}.apk"
+          cp Essentials-Reader.apk "$APK"
+          # If a release for this tag was already made by hand on GitHub, attach the
+          # APK to it (replacing an older copy) instead of failing.
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$APK" --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" "$APK" \
+              --repo "$GITHUB_REPOSITORY" --title "Essentials Reader $GITHUB_REF_NAME" --generate-notes
+          fi
