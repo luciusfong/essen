@@ -1,0 +1,1914 @@
+# Essential books in philosophy, history and literature on Project Gutenberg.
+#
+# Order = priority. Tier 1 is the core canon most central to the three fields,
+# tier 2 the other major works, tier 3 adds breadth. download_essentials.py walks
+# this list top to bottom and downloads all of it (or stops at --limit N if given,
+# so whatever gets cut is cut from the end).
+#
+# Line format:   author | title            one book
+#                author | title | *        every volume of a multi-volume work
+#                author | title | id=1234  pin an exact Gutenberg ebook number
+#                author | title A / title B   alternative titles, tried in order
+# "author" and "title" are matched loosely (case, accents and punctuation ignored;
+# every word must appear). Lines starting with # are comments. Edit freely.
+
+# =====================================================================
+# TIER 1 — CORE CANON
+# =====================================================================
+
+# --- Philosophy: foundations ---
+Plato | The Republic
+Plato | Apology
+Plato | Crito
+Plato | Phaedo
+Plato | Symposium
+Plato | Meno
+Plato | Gorgias
+Plato | Phaedrus
+Plato | Euthyphro
+Plato | Timaeus
+Plato | Theaetetus
+Plato | Laws
+Aristotle | Nicomachean Ethics
+Aristotle | Politics
+Aristotle | Poetics
+Aristotle | Categories
+Aristotle | Metaphysics
+Aristotle | Rhetoric
+Lucretius | On the Nature of Things / De Rerum Natura
+Epictetus | Enchiridion / Golden Sayings of Epictetus
+Epictetus | Discourses
+Marcus Aurelius | Meditations / Thoughts of Marcus Aurelius
+Seneca | Moral Letters / Letters to Lucilius / Epistulae Morales
+Seneca | On Benefits
+Cicero | On Duties / De Officiis / Offices
+Cicero | Treatises on Friendship and Old Age
+Diogenes Laertius | Lives of Eminent Philosophers
+Confucius | Analects / Sayings of Confucius
+Lao | Tao Te Ching / Tao Teh King
+Sun Tzu | The Art of War
+Mencius | Works of Mencius / Mencius
+Augustine | Confessions
+Augustine | City of God | *
+Boethius | Consolation of Philosophy
+Thomas Aquinas | Summa Theologica | *
+Machiavelli | The Prince
+Machiavelli | Discourses on the First Decade of Titus Livius
+More | Utopia
+Erasmus | In Praise of Folly
+Montaigne | Essays of Michel de Montaigne | *
+Bacon | Novum Organum
+Bacon | Essays
+Bacon | New Atlantis
+Hobbes | Leviathan
+Descartes | Discourse on the Method
+Descartes | Meditations on First Philosophy
+Spinoza | Ethics
+Spinoza | Theologico-Political Treatise | *
+Pascal | Pensees / Thoughts
+Locke | Essay Concerning Humane Understanding | *
+Locke | Second Treatise of Government
+Locke | A Letter Concerning Toleration
+Leibniz | Theodicy
+Leibniz | Monadology
+Berkeley | Treatise Concerning the Principles of Human Knowledge
+Berkeley | Three Dialogues between Hylas and Philonous
+Hume | A Treatise of Human Nature
+Hume | An Enquiry Concerning Human Understanding
+Hume | An Enquiry Concerning the Principles of Morals
+Hume | Dialogues Concerning Natural Religion
+Montesquieu | The Spirit of Laws | *
+Voltaire | Philosophical Dictionary
+Rousseau | The Social Contract
+Rousseau | Discourse on the Origin of Inequality
+Rousseau | Emile
+Smith | Wealth of Nations
+Smith | Theory of Moral Sentiments
+Kant | Critique of Pure Reason
+Kant | Critique of Practical Reason
+Kant | Critique of Judgement
+Kant | Fundamental Principles of the Metaphysic of Morals
+Kant | Prolegomena to Any Future Metaphysics
+Kant | Perpetual Peace
+Burke | Reflections on the Revolution in France
+Paine | Common Sense
+Paine | Rights of Man
+Wollstonecraft | Vindication of the Rights of Woman
+Bentham | Introduction to the Principles of Morals and Legislation
+Hegel | Philosophy of Mind
+Hegel | Logic
+Schopenhauer | The World as Will and Idea | *
+Schopenhauer | Essays of Schopenhauer
+Kierkegaard | Selections from the Writings of Kierkegaard
+Mill | On Liberty
+Mill | Utilitarianism
+Mill | The Subjection of Women
+Mill | Considerations on Representative Government
+Marx | Communist Manifesto / Manifesto of the Communist Party
+Marx | Capital
+Darwin | On the Origin of Species
+Darwin | Descent of Man
+Nietzsche | Thus Spake Zarathustra
+Nietzsche | Beyond Good and Evil
+Nietzsche | Genealogy of Morals
+Nietzsche | The Birth of Tragedy
+Nietzsche | Twilight of the Idols
+Nietzsche | The Antichrist
+Nietzsche | The Joyful Wisdom
+Nietzsche | Human, All Too Human
+Emerson | Essays First Series
+Emerson | Nature
+Thoreau | Walden
+Thoreau | Civil Disobedience
+James | Pragmatism
+James | The Varieties of Religious Experience
+James | The Principles of Psychology | *
+Freud | Interpretation of Dreams
+Freud | Civilization and Its Discontents
+Russell | The Problems of Philosophy
+Russell | Mysticism and Logic
+Bergson | Creative Evolution
+Wittgenstein | Tractatus Logico-Philosophicus
+Dewey | Democracy and Education
+
+# --- History: foundations ---
+Herodotus | History of Herodotus | *
+Thucydides | History of the Peloponnesian War
+Xenophon | Anabasis
+Xenophon | Hellenica
+Xenophon | Cyropaedia
+Xenophon | Memorabilia
+Polybius | Histories of Polybius | *
+Caesar | Gallic War
+Caesar | Civil War
+Sallust | Conspiracy of Catiline
+Livy | History of Rome | *
+Plutarch | Plutarch's Lives | *
+Tacitus | Annals
+Tacitus | Histories
+Tacitus | Germania
+Tacitus | Agricola
+Suetonius | Lives of the Twelve Caesars / The Twelve Caesars
+Josephus | Antiquities of the Jews
+Josephus | The Wars of the Jews
+Eusebius | Church History
+Procopius | Secret History
+Bede | Ecclesiastical History of the English Nation
+Anonymous | Anglo-Saxon Chronicle
+Einhard | Life of Charlemagne
+Froissart | Chronicles of Froissart
+Polo | Travels of Marco Polo | *
+Las Casas | Brief Account of the Devastation of the Indies
+Gibbon | History of the Decline and Fall of the Roman Empire | *
+Hume | History of England | *
+Carlyle | The French Revolution | *
+Macaulay | History of England from the Accession of James II | *
+Tocqueville | Democracy in America | *
+Tocqueville | The Old Regime and the Revolution
+Mommsen | History of Rome | *
+Burckhardt | Civilisation of the Renaissance in Italy
+Prescott | History of the Conquest of Mexico | *
+Prescott | History of the Conquest of Peru
+Parkman | The Oregon Trail
+Motley | The Rise of the Dutch Republic | *
+Grote | History of Greece | *
+Michelet | History of the French Revolution
+Hamilton | The Federalist Papers / The Federalist
+Douglass | Narrative of the Life of Frederick Douglass
+Lincoln | Lincoln's Speeches and Letters
+Grant | Personal Memoirs of U. S. Grant | *
+Franklin | Autobiography of Benjamin Franklin
+Du Bois | The Souls of Black Folk
+Washington | Up from Slavery
+Turner | The Frontier in American History
+Adams | The Education of Henry Adams
+Pepys | Diary of Samuel Pepys | *
+
+# --- Literature: foundations ---
+Homer | The Iliad
+Homer | The Odyssey
+Hesiod | Hesiod, the Homeric Hymns, and Homerica
+Aeschylus | Agamemnon
+Aeschylus | Prometheus Bound
+Aeschylus | The House of Atreus
+Sophocles | Oedipus King of Thebes / Oedipus the King / Oedipus Tyrannus
+Sophocles | Antigone
+Sophocles | The Seven Plays in English Verse
+Euripides | Medea
+Euripides | The Bacchae
+Euripides | The Trojan Women
+Aristophanes | The Frogs
+Aristophanes | The Clouds
+Aristophanes | Lysistrata
+Virgil | Aeneid
+Virgil | Georgics
+Ovid | Metamorphoses
+Horace | Odes
+Anonymous | Epic of Gilgamesh / Gilgamesh
+Anonymous | Beowulf
+Anonymous | The Thousand and One Nights / Arabian Nights | *
+Anonymous | Song of Roland
+Anonymous | Nibelungenlied
+Anonymous | Mahabharata | *
+Valmiki | Ramayana
+Anonymous | Bhagavad-Gita / Song Celestial
+Anonymous | Sir Gawain and the Green Knight
+Dante | Divine Comedy / Divina Commedia
+Dante | Inferno
+Petrarch | Sonnets
+Boccaccio | Decameron
+Chaucer | Canterbury Tales
+Malory | Le Morte d'Arthur | *
+Rabelais | Gargantua and Pantagruel
+Cervantes | Don Quixote
+Shakespeare | Hamlet
+Shakespeare | King Lear
+Shakespeare | Macbeth
+Shakespeare | Othello
+Shakespeare | Romeo and Juliet
+Shakespeare | The Tempest
+Shakespeare | A Midsummer Night's Dream
+Shakespeare | Julius Caesar
+Shakespeare | Twelfth Night
+Shakespeare | The Merchant of Venice
+Shakespeare | Henry IV
+Shakespeare | Richard III
+Shakespeare | Antony and Cleopatra
+Shakespeare | Shakespeare's Sonnets
+Marlowe | Doctor Faustus
+Jonson | Volpone
+Spenser | The Faerie Queene | *
+Milton | Paradise Lost
+Milton | Areopagitica
+Moliere | Tartuffe
+Moliere | The Misanthrope
+Racine | Phaedra
+Swift | Gulliver's Travels
+Swift | A Modest Proposal
+Defoe | Robinson Crusoe
+Fielding | History of Tom Jones, a Foundling
+Richardson | Pamela
+Sterne | Life and Opinions of Tristram Shandy
+Voltaire | Candide
+Goethe | Faust
+Goethe | The Sorrows of Young Werther
+Austen | Pride and Prejudice
+Austen | Emma
+Austen | Sense and Sensibility
+Austen | Persuasion
+Austen | Mansfield Park
+Shelley | Frankenstein
+Bronte | Jane Eyre
+Bronte | Wuthering Heights
+Dickens | Great Expectations
+Dickens | Bleak House
+Dickens | David Copperfield
+Dickens | A Tale of Two Cities
+Dickens | Oliver Twist
+Thackeray | Vanity Fair
+Eliot | Middlemarch
+Hardy | Tess of the d'Urbervilles
+Melville | Moby Dick
+Hawthorne | The Scarlet Letter
+Twain | Adventures of Huckleberry Finn
+Whitman | Leaves of Grass
+Dickinson | Poems by Emily Dickinson
+Poe | The Raven
+Poe | Works of Edgar Allan Poe | *
+Stendhal | The Red and the Black
+Balzac | Pere Goriot
+Hugo | Les Miserables
+Hugo | Notre-Dame de Paris
+Flaubert | Madame Bovary
+Zola | Germinal
+Dumas | The Count of Monte Cristo
+Pushkin | Eugene Oneguine / Eugene Onegin
+Gogol | Dead Souls
+Turgenev | Fathers and Sons
+Dostoyevsky | Crime and Punishment
+Dostoyevsky | The Brothers Karamazov
+Dostoyevsky | The Idiot
+Dostoyevsky | Notes from the Underground / Notes from Underground
+Dostoyevsky | The Possessed / Demons / The Devils
+Tolstoy | War and Peace
+Tolstoy | Anna Karenina
+Tolstoy | The Death of Ivan Ilyitch
+Chekhov | Plays by Anton Chekhov
+Ibsen | A Doll's House
+Ibsen | Hedda Gabler
+Ibsen | Peer Gynt
+Kafka | Metamorphosis / Die Verwandlung
+Kafka | The Trial
+Joyce | Ulysses
+Joyce | A Portrait of the Artist as a Young Man
+Joyce | Dubliners
+Woolf | Mrs. Dalloway
+Woolf | To the Lighthouse
+Conrad | Heart of Darkness
+Conrad | Nostromo
+Conrad | Lord Jim
+James | The Portrait of a Lady
+Wilde | The Picture of Dorian Gray
+Wilde | The Importance of Being Earnest
+Proust | Swann's Way
+Mann | Buddenbrooks
+Fitzgerald | The Great Gatsby
+Eliot | The Waste Land
+Faulkner | The Sound and the Fury
+Hemingway | The Sun Also Rises
+Hemingway | A Farewell to Arms
+
+# =====================================================================
+# TIER 2 — MAJOR WORKS
+# =====================================================================
+
+# --- Philosophy ---
+Plato | Protagoras
+Plato | Statesman
+Plato | Sophist
+Plato | Parmenides
+Plato | Philebus
+Plato | Critias
+Plato | Cratylus
+Plato | Laches
+Plato | Charmides
+Plato | Lysis
+Plato | Ion
+Plato | Euthydemus
+Plato | Alcibiades
+Aristotle | On the Heavens
+Aristotle | On the Soul
+Aristotle | The Athenian Constitution
+Aristotle | Physics
+Xenophon | The Symposium
+Xenophon | Economist
+Cicero | On the Nature of the Gods
+Cicero | The Republic of Cicero
+Cicero | Orations | *
+Seneca | Of Peace of Mind
+Plutarch | Morals | *
+Sextus Empiricus | Outlines of Pyrrhonism
+Plotinus | Enneads
+Anselm | Proslogium
+Abelard | Historia Calamitatum
+Kempis | Imitation of Christ
+Pico della Mirandola | Oration on the Dignity of Man
+Luther | Ninety-Five Theses
+Luther | Address to the Christian Nobility
+Calvin | Institutes of the Christian Religion
+Grotius | The Rights of War and Peace
+Bacon | The Advancement of Learning
+Galileo | Dialogues Concerning Two New Sciences
+Hobbes | De Cive
+Descartes | Principles of Philosophy
+Descartes | Passions of the Soul
+Malebranche | Search after Truth
+La Rochefoucauld | Maxims
+Pascal | Provincial Letters
+Mandeville | Fable of the Bees
+Shaftesbury | Characteristicks of Men, Manners, Opinions, Times
+Butler | Analogy of Religion
+Vico | New Science
+Condillac | Treatise on the Sensations
+Diderot | Rameau's Nephew
+Diderot | Encyclopedia
+Helvetius | De l'Esprit
+Holbach | System of Nature
+Beccaria | Of Crimes and Punishments
+Condorcet | Outlines of an Historical View of the Progress of the Human Mind
+Reid | Inquiry into the Human Mind
+Ferguson | An Essay on the History of Civil Society
+Godwin | Enquiry Concerning Political Justice | *
+Malthus | Essay on the Principle of Population
+Ricardo | Principles of Political Economy and Taxation
+Fichte | The Vocation of Man
+Fichte | Addresses to the German Nation
+Schelling | Philosophy of Art
+Hegel | The Philosophy of History
+Hegel | Philosophy of Right
+Feuerbach | The Essence of Christianity
+Comte | Positive Philosophy | *
+Mill | A System of Logic
+Mill | Principles of Political Economy
+Mill | Autobiography
+Carlyle | Sartor Resartus
+Carlyle | On Heroes, Hero-Worship, and the Heroic in History
+Spencer | First Principles
+Spencer | Social Statics
+Proudhon | What Is Property?
+Engels | Condition of the Working-Class in England in 1844
+Engels | Socialism: Utopian and Scientific
+Marx | Eighteenth Brumaire of Louis Bonaparte
+Marx | Critique of Political Economy
+Bakunin | God and the State
+Kropotkin | Mutual Aid
+Kropotkin | The Conquest of Bread
+Sidgwick | Methods of Ethics
+Green | Prolegomena to Ethics
+Bradley | Appearance and Reality
+Bosanquet | Philosophical Theory of the State
+Peirce | Chance, Love, and Logic
+Royce | The Spirit of Modern Philosophy
+James | The Will to Believe
+James | A Pluralistic Universe
+Dewey | How We Think
+Dewey | Human Nature and Conduct
+Santayana | The Sense of Beauty
+Santayana | The Life of Reason | *
+Bergson | Time and Free Will
+Bergson | Laughter
+Bergson | Matter and Memory
+Husserl | Ideas
+Russell | Our Knowledge of the External World
+Russell | Political Ideals
+Russell | Proposed Roads to Freedom
+Russell | The Analysis of Mind
+Moore | Principia Ethica
+Freud | Dream Psychology
+Freud | Three Contributions to the Theory of Sex
+Freud | Totem and Taboo
+Freud | Beyond the Pleasure Principle
+Freud | The Future of an Illusion
+Jung | Psychology of the Unconscious
+Weber | The Protestant Ethic and the Spirit of Capitalism
+Durkheim | Elementary Forms of the Religious Life
+Veblen | Theory of the Leisure Class
+Frazer | The Golden Bough
+Tylor | Primitive Culture | *
+Le Bon | The Crowd
+Sorel | Reflections on Violence
+Unamuno | Tragic Sense of Life
+Croce | Aesthetic as Science of Expression
+Huxley | Evidence as to Man's Place in Nature
+Lippmann | Public Opinion
+Weininger | Sex and Character
+Gandhi | Indian Home Rule
+Tagore | Sadhana
+Anonymous | Upanishads
+Anonymous | Dhammapada
+Chuang Tzu | Chuang Tzu
+Anonymous | The Koran
+Maimonides | Guide for the Perplexed
+Averroes | Incoherence of the Incoherence
+Al-Ghazali | Confessions of Al Ghazzali
+Ibn Khaldun | Muqaddimah
+Anonymous | King James Version of the Bible / King James Bible
+
+# --- History ---
+Arrian | Anabasis of Alexander
+Diodorus | Library of History
+Ammianus | Roman History
+Pausanias | Description of Greece
+Strabo | Geography | *
+Dio | Roman History
+Appian | Civil Wars
+Herodian | History of the Roman Empire
+Anonymous | Historia Augusta
+Gregory of Tours | History of the Franks
+Jordanes | Origin and Deeds of the Goths
+Geoffrey of Monmouth | History of the Kings of Britain
+Joinville | Memoirs of the Crusades
+Villehardouin | Memoirs of the Crusades
+Anna Comnena | Alexiad
+Commynes | Memoirs of Philip de Commines | *
+Machiavelli | History of Florence
+Guicciardini | History of Italy
+Vasari | Lives of the Most Excellent Painters, Sculptors, and Architects | *
+Cellini | Autobiography of Benvenuto Cellini
+Bernal Diaz | True History of the Conquest of New Spain | *
+Columbus | Journal of Christopher Columbus
+Hakluyt | Principal Navigations | *
+Clarendon | History of the Rebellion | *
+Bradford | Of Plymouth Plantation
+Saint-Simon | Memoirs of Louis XIV and His Court | *
+Voltaire | The Age of Louis XIV
+Voltaire | History of Charles XII
+Robertson | History of the Reign of the Emperor Charles V | *
+Robertson | History of America | *
+Gibbon | Memoirs of My Life and Writings
+Boswell | Life of Samuel Johnson | *
+Crevecoeur | Letters from an American Farmer
+Equiano | Interesting Narrative of the Life of Olaudah Equiano
+Jefferson | Notes on the State of Virginia
+Madison | Journal of the Federal Convention
+Napoleon | Memoirs of Napoleon Bonaparte | *
+Segur | Napoleon's Expedition to Russia
+Clausewitz | On War | *
+Ranke | History of the Popes | *
+Ranke | History of the Latin and Teutonic Nations
+Guizot | History of Civilization in Europe
+Thierry | History of the Conquest of England by the Normans
+Thiers | History of the French Revolution
+Lamartine | History of the Girondists | *
+Taine | Origins of Contemporary France | *
+Taine | History of English Literature | *
+Michelet | Joan of Arc
+Macaulay | Critical and Historical Essays | *
+Froude | History of England from the Fall of Wolsey | *
+Green | A Short History of the English People
+Lecky | History of European Morals | *
+Lecky | History of the Rise and Influence of the Spirit of Rationalism in Europe
+Buckle | History of Civilization in England | *
+Maine | Ancient Law
+Fustel de Coulanges | The Ancient City
+Stubbs | Constitutional History of England
+Maitland | Domesday Book and Beyond
+Bryce | The Holy Roman Empire
+Bryce | The American Commonwealth | *
+Acton | Lectures on Modern History
+Acton | Lectures on the French Revolution
+Mahan | Influence of Sea Power upon History
+Seeley | Expansion of England
+Freeman | History of the Norman Conquest of England | *
+Parkman | Montcalm and Wolfe
+Parkman | Pioneers of France in the New World
+Parkman | La Salle and the Discovery of the Great West
+Parkman | The Jesuits in North America
+Parkman | The Conspiracy of Pontiac | *
+Prescott | History of the Reign of Ferdinand and Isabella | *
+Prescott | History of the Reign of Philip the Second | *
+Motley | History of the United Netherlands | *
+Bancroft | History of the United States | *
+Fiske | The Critical Period of American History
+Adams | History of the United States of America during the Administrations of Jefferson and Madison | *
+Roosevelt | The Winning of the West | *
+Roosevelt | The Naval War of 1812
+Beard | An Economic Interpretation of the Constitution of the United States
+Stowe | Key to Uncle Tom's Cabin
+Jacobs | Incidents in the Life of a Slave Girl
+Northup | Twelve Years a Slave
+Douglass | My Bondage and My Freedom
+Lincoln | Lincoln-Douglas Debates
+Sherman | Memoirs of General William T. Sherman | *
+Chesnut | A Diary from Dixie
+Riis | How the Other Half Lives
+Wells | The Outline of History | *
+Wells | A Short History of the World
+Van Loon | The Story of Mankind
+Huizinga | Waning of the Middle Ages
+Strachey | Eminent Victorians
+Strachey | Queen Victoria
+Keynes | Economic Consequences of the Peace
+Reed | Ten Days That Shook the World
+Lenin | State and Revolution
+Lenin | Imperialism, the Highest Stage of Capitalism
+Lawrence | Revolt in the Desert
+Churchill | The River War
+Churchill | My African Journey
+Jusserand | English Wayfaring Life in the Middle Ages
+Pirenne | Medieval Cities
+Haskins | The Renaissance of the Twelfth Century
+Lea | History of the Inquisition of the Middle Ages | *
+Okakura | The Book of Tea
+Nitobe | Bushido, the Soul of Japan
+Murasaki | The Tale of Genji
+Sima Qian | Records of the Grand Historian
+Anonymous | The Domesday Book
+
+# --- Literature ---
+Homer | The Homeric Hymns
+Pindar | Odes of Pindar
+Sappho | Sappho
+Aeschylus | The Persians
+Aeschylus | The Seven Against Thebes
+Aeschylus | The Suppliants
+Aeschylus | Eumenides
+Aeschylus | The Libation Bearers
+Sophocles | Electra
+Sophocles | Oedipus at Colonus
+Sophocles | Ajax
+Sophocles | Philoctetes
+Euripides | Hippolytus
+Euripides | Alcestis
+Euripides | Electra
+Euripides | Iphigenia in Tauris
+Euripides | Ion
+Euripides | Hecuba
+Euripides | The Cyclops
+Aristophanes | The Birds
+Aristophanes | The Wasps
+Aristophanes | The Knights
+Aristophanes | Acharnians
+Aristophanes | The Peace
+Menander | Plays and Fragments
+Apollonius | Argonautica
+Theocritus | Idylls
+Plautus | Comedies of Plautus | *
+Terence | Comedies of Terence
+Catullus | Poems of Catullus
+Virgil | Eclogues
+Ovid | The Art of Love
+Ovid | Heroides
+Ovid | Fasti
+Horace | Satires
+Horace | Epistles
+Juvenal | Satires of Juvenal
+Martial | Epigrams
+Petronius | Satyricon
+Apuleius | The Golden Ass
+Seneca | Tragedies
+Lucian | Works of Lucian | *
+Longus | Daphnis and Chloe
+Kalidasa | Sakuntala
+Anonymous | Panchatantra
+Firdausi | Shahnameh | *
+Omar Khayyam | Rubaiyat
+Rumi | Masnavi
+Hafiz | Divan
+Saadi | The Gulistan
+Anonymous | Poetic Edda
+Snorri | Prose Edda
+Snorri | Heimskringla | *
+Anonymous | Njal's Saga
+Anonymous | Egil's Saga
+Anonymous | Volsunga Saga
+Anonymous | Kalevala | *
+Anonymous | Mabinogion
+Anonymous | Poem of the Cid
+Chretien de Troyes | Four Arthurian Romances
+Marie de France | Lays of Marie de France
+Anonymous | Romance of the Rose
+Anonymous | Aucassin and Nicolette
+Anonymous | Reynard the Fox
+Villon | Poems of Francois Villon
+Langland | Piers Plowman
+Gower | Confessio Amantis
+Anonymous | Everyman
+Ariosto | Orlando Furioso | *
+Tasso | Jerusalem Delivered
+Castiglione | The Book of the Courtier
+Camoes | The Lusiads
+Rojas | Celestina
+Anonymous | Lazarillo de Tormes
+Lope de Vega | Four Plays
+Calderon | Life Is a Dream
+Sidney | Defence of Poesie
+Sidney | Arcadia
+Spenser | Shepheardes Calender
+Marlowe | Tamburlaine
+Marlowe | The Jew of Malta
+Kyd | The Spanish Tragedy
+Shakespeare | As You Like It
+Shakespeare | Much Ado About Nothing
+Shakespeare | Measure for Measure
+Shakespeare | The Winter's Tale
+Shakespeare | Coriolanus
+Shakespeare | Richard II
+Shakespeare | Henry V
+Shakespeare | Henry VIII
+Shakespeare | The Taming of the Shrew
+Shakespeare | Titus Andronicus
+Shakespeare | Troilus and Cressida
+Shakespeare | Cymbeline
+Shakespeare | Pericles
+Shakespeare | Timon of Athens
+Shakespeare | King John
+Shakespeare | The Merry Wives of Windsor
+Shakespeare | All's Well That Ends Well
+Shakespeare | Love's Labour's Lost
+Shakespeare | The Comedy of Errors
+Shakespeare | The Two Gentlemen of Verona
+Shakespeare | Venus and Adonis
+Jonson | The Alchemist
+Jonson | Every Man in His Humour
+Webster | The Duchess of Malfi
+Webster | The White Devil
+Middleton | The Changeling
+Ford | 'Tis Pity She's a Whore
+Donne | Poems of John Donne | *
+Herbert | The Temple
+Marvell | Poems of Andrew Marvell
+Burton | The Anatomy of Melancholy
+Browne | Religio Medici
+Walton | The Compleat Angler
+Bunyan | The Pilgrim's Progress
+Milton | Paradise Regained
+Milton | Samson Agonistes
+Dryden | All for Love
+Dryden | Absalom and Achitophel
+Corneille | The Cid
+Moliere | The Miser
+Moliere | The School for Wives
+Moliere | The Imaginary Invalid
+Moliere | The Would-Be Gentleman
+Racine | Andromache
+Racine | Britannicus
+La Fontaine | Fables
+La Bruyere | Characters
+Madame de La Fayette | The Princess of Cleves
+Perrault | Fairy Tales
+Congreve | The Way of the World
+Wycherley | The Country Wife
+Behn | Oroonoko
+Pope | Essay on Man
+Pope | Rape of the Lock
+Pope | The Dunciad
+Swift | A Tale of a Tub
+Defoe | Moll Flanders
+Defoe | A Journal of the Plague Year
+Addison | The Spectator | *
+Gay | The Beggar's Opera
+Johnson | Rasselas
+Johnson | Lives of the English Poets | *
+Fielding | Joseph Andrews
+Richardson | Clarissa | *
+Smollett | Humphry Clinker
+Smollett | Roderick Random
+Goldsmith | The Vicar of Wakefield
+Goldsmith | She Stoops to Conquer
+Sheridan | The School for Scandal
+Sheridan | The Rivals
+Walpole | The Castle of Otranto
+Radcliffe | The Mysteries of Udolpho
+Lewis | The Monk
+Beckford | Vathek
+Gray | Elegy Written in a Country Churchyard
+Burns | Poems and Songs of Robert Burns
+Blake | Songs of Innocence and of Experience
+Blake | The Marriage of Heaven and Hell
+Wordsworth | Lyrical Ballads
+Wordsworth | The Prelude
+Coleridge | Rime of the Ancient Mariner
+Coleridge | Biographia Literaria
+Byron | Don Juan
+Byron | Childe Harold's Pilgrimage
+Shelley | Prometheus Unbound
+Shelley | Complete Poetical Works of Percy Bysshe Shelley | *
+Keats | Poems of John Keats
+Scott | Ivanhoe
+Scott | Waverley
+Scott | The Heart of Midlothian
+Scott | Rob Roy
+Austen | Northanger Abbey
+Lamb | Essays of Elia
+Hazlitt | Table Talk
+De Quincey | Confessions of an English Opium-Eater
+Lessing | Nathan the Wise
+Lessing | Laocoon
+Schiller | William Tell
+Schiller | The Robbers
+Schiller | Wallenstein
+Schiller | Mary Stuart
+Goethe | Wilhelm Meister's Apprenticeship
+Goethe | Elective Affinities
+Goethe | Poetry and Truth
+Kleist | Michael Kohlhaas
+Hoffmann | The Sandman
+Novalis | Hymns to the Night
+Heine | Book of Songs
+Grimm | Grimms' Fairy Tales
+Andersen | Fairy Tales
+Chateaubriand | Atala
+Constant | Adolphe
+Laclos | Dangerous Liaisons
+Prevost | Manon Lescaut
+Rousseau | Confessions
+Rousseau | Julie, or the New Heloise
+Beaumarchais | The Barber of Seville
+Beaumarchais | The Marriage of Figaro
+Diderot | Jacques the Fatalist
+Stendhal | The Charterhouse of Parma
+Balzac | Eugenie Grandet
+Balzac | Lost Illusions
+Balzac | Cousin Bette
+Balzac | The Wild Ass's Skin
+Hugo | The Toilers of the Sea
+Hugo | Ninety-Three
+Dumas | The Three Musketeers
+Sand | Indiana
+Musset | Confession of a Child of the Century
+Merimee | Carmen
+Flaubert | Sentimental Education
+Flaubert | Salammbo
+Flaubert | Three Tales
+Flaubert | The Temptation of St. Anthony
+Baudelaire | The Flowers of Evil
+Verlaine | Poems of Paul Verlaine
+Rimbaud | A Season in Hell
+Zola | L'Assommoir
+Zola | Nana
+Zola | The Belly of Paris
+Zola | The Debacle
+Maupassant | Bel-Ami
+Maupassant | Short Stories of de Maupassant
+Maupassant | A Woman's Life
+Daudet | Tartarin of Tarascon
+Huysmans | Against the Grain
+France | Penguin Island
+France | Thais
+Rostand | Cyrano de Bergerac
+Verne | Twenty Thousand Leagues Under the Sea
+Verne | Around the World in Eighty Days
+Gide | The Immoralist
+Colette | Claudine at School
+Manzoni | The Betrothed
+Leopardi | Poems
+Verga | The House by the Medlar Tree
+D'Annunzio | The Flame
+Pirandello | Six Characters in Search of an Author
+Galdos | Dona Perfecta
+Clarin | La Regenta
+Machado de Assis | Epitaphs of a Small Winner
+Pushkin | The Captain's Daughter
+Pushkin | Boris Godunov
+Lermontov | A Hero of Our Time
+Gogol | The Inspector-General
+Gogol | Taras Bulba
+Gogol | The Overcoat
+Goncharov | Oblomov
+Turgenev | A House of Gentlefolk
+Turgenev | On the Eve
+Turgenev | A Sportsman's Sketches
+Turgenev | Smoke
+Turgenev | Virgin Soil
+Dostoyevsky | The House of the Dead
+Dostoyevsky | Poor Folk
+Dostoyevsky | White Nights
+Dostoyevsky | The Gambler
+Tolstoy | Resurrection
+Tolstoy | The Kreutzer Sonata
+Tolstoy | Childhood
+Tolstoy | Hadji Murad
+Tolstoy | What Is Art?
+Tolstoy | The Kingdom of God Is Within You
+Tolstoy | A Confession
+Chekhov | The Cherry Orchard
+Chekhov | The Sea-Gull
+Chekhov | Uncle Vanya
+Chekhov | Three Sisters
+Chekhov | The Lady with the Dog
+Chekhov | Ward No. 6
+Gorky | Mother
+Gorky | The Lower Depths
+Andreyev | The Seven Who Were Hanged
+Bely | St. Petersburg
+Sienkiewicz | Quo Vadis
+Ibsen | An Enemy of the People
+Ibsen | Ghosts
+Ibsen | The Wild Duck
+Ibsen | Brand
+Ibsen | Rosmersholm
+Ibsen | The Master Builder
+Strindberg | Miss Julia
+Strindberg | The Father
+Strindberg | A Dream Play
+Hamsun | Hunger
+Hamsun | Growth of the Soil
+Lagerlof | Gosta Berling's Saga
+Jacobsen | Niels Lyhne
+Kierkegaard | Either/Or
+Hauptmann | The Weavers
+Fontane | Effi Briest
+Keller | Green Henry
+Storm | Immensee
+Mann | Death in Venice
+Mann | Tonio Kroger
+Mann | The Magic Mountain
+Rilke | The Notebooks of Malte Laurids Brigge
+Rilke | Duino Elegies
+Hesse | Siddhartha
+Hesse | Demian
+Hesse | Steppenwolf
+Kafka | The Castle
+Kafka | Amerika
+Schnitzler | La Ronde
+Musil | Young Torless
+Wedekind | Spring's Awakening
+Hasek | The Good Soldier Svejk
+Capek | R.U.R.
+Remarque | All Quiet on the Western Front
+# Still in copyright (not on Gutenberg): listed so you can attach your own copy.
+Rand | The Fountainhead
+Dickens | Little Dorrit
+Dickens | Our Mutual Friend
+Dickens | Hard Times
+Dickens | The Pickwick Papers
+Dickens | Dombey and Son
+Dickens | Nicholas Nickleby
+Dickens | A Christmas Carol
+Dickens | The Old Curiosity Shop
+Dickens | Martin Chuzzlewit
+Thackeray | The History of Henry Esmond
+Thackeray | Barry Lyndon
+Thackeray | Pendennis
+Bronte | Villette
+Bronte | The Tenant of Wildfell Hall
+Bronte | Agnes Grey
+Bronte | Shirley
+Gaskell | North and South
+Gaskell | Cranford
+Gaskell | Mary Barton
+Gaskell | Wives and Daughters
+Eliot | The Mill on the Floss
+Eliot | Silas Marner
+Eliot | Adam Bede
+Eliot | Daniel Deronda
+Trollope | Barchester Towers
+Trollope | The Way We Live Now
+Trollope | The Warden
+Collins | The Woman in White
+Collins | The Moonstone
+Meredith | The Egoist
+Hardy | Jude the Obscure
+Hardy | Far from the Madding Crowd
+Hardy | The Mayor of Casterbridge
+Hardy | The Return of the Native
+Carroll | Alice's Adventures in Wonderland
+Carroll | Through the Looking-Glass
+Stevenson | Strange Case of Dr Jekyll and Mr Hyde
+Stevenson | Treasure Island
+Stevenson | Kidnapped
+Stoker | Dracula
+Wilde | The Ballad of Reading Gaol
+Wilde | De Profundis
+Wilde | An Ideal Husband
+Wilde | Lady Windermere's Fan
+Wilde | Intentions
+Doyle | The Adventures of Sherlock Holmes
+Kipling | Kim
+Kipling | The Jungle Book
+Wells | The Time Machine
+Wells | The War of the Worlds
+Wells | The Island of Doctor Moreau
+Wells | Tono-Bungay
+Butler | The Way of All Flesh
+Butler | Erewhon
+Gissing | New Grub Street
+Moore | Esther Waters
+Pater | The Renaissance
+Ruskin | Unto This Last
+Ruskin | Sesame and Lilies
+Ruskin | The Stones of Venice | *
+Arnold | Culture and Anarchy
+Arnold | Essays in Criticism
+Newman | Apologia Pro Vita Sua
+Newman | The Idea of a University
+Tennyson | Idylls of the King
+Tennyson | In Memoriam
+Browning | Men and Women
+Browning | The Ring and the Book
+Browning | Sonnets from the Portuguese
+Rossetti | Goblin Market
+Swinburne | Poems and Ballads
+Hopkins | Poems of Gerard Manley Hopkins
+Housman | A Shropshire Lad
+Morris | News from Nowhere
+Conrad | The Secret Agent
+Conrad | Under Western Eyes
+Conrad | Victory
+Conrad | The Nigger of the Narcissus
+Conrad | Typhoon
+James | The Ambassadors
+James | The Wings of the Dove
+James | The Golden Bowl
+James | Washington Square
+James | The Turn of the Screw
+James | Daisy Miller
+James | The Bostonians
+Ford | The Good Soldier
+Forster | A Room with a View
+Forster | Howards End
+Forster | A Passage to India
+Lawrence | Sons and Lovers
+Lawrence | The Rainbow
+Lawrence | Women in Love
+Woolf | Jacob's Room
+Woolf | Orlando
+Woolf | A Room of One's Own
+Woolf | The Voyage Out
+Joyce | Chamber Music
+Mansfield | The Garden Party
+Yeats | The Wild Swans at Coole
+Yeats | The Tower
+Synge | The Playboy of the Western World
+Shaw | Pygmalion
+Shaw | Man and Superman
+Shaw | Major Barbara
+Shaw | Saint Joan
+Shaw | Heartbreak House
+Barrie | Peter Pan
+Chesterton | The Man Who Was Thursday
+Chesterton | Orthodoxy
+Huxley | Crome Yellow
+Huxley | Point Counter Point
+Eliot | Prufrock and Other Observations
+Eliot | The Sacred Wood
+Pound | Personae
+Owen | Poems by Wilfred Owen
+Sassoon | Counter-Attack
+Brooke | Collected Poems of Rupert Brooke
+Graves | Good-Bye to All That
+Irving | The Sketch Book of Geoffrey Crayon
+Cooper | The Last of the Mohicans
+Cooper | The Deerslayer
+Hawthorne | The House of the Seven Gables
+Hawthorne | Twice-Told Tales
+Hawthorne | The Blithedale Romance
+Melville | Bartleby, the Scrivener
+Melville | Billy Budd
+Melville | Typee
+Melville | The Confidence-Man
+Stowe | Uncle Tom's Cabin
+Twain | The Adventures of Tom Sawyer
+Twain | Life on the Mississippi
+Twain | A Connecticut Yankee in King Arthur's Court
+Twain | Pudd'nhead Wilson
+Twain | The Innocents Abroad
+Alcott | Little Women
+Howells | The Rise of Silas Lapham
+Crane | The Red Badge of Courage
+Crane | Maggie: A Girl of the Streets
+Chopin | The Awakening
+Gilman | The Yellow Wallpaper
+Wharton | The Age of Innocence
+Wharton | The House of Mirth
+Wharton | Ethan Frome
+Dreiser | Sister Carrie
+Dreiser | An American Tragedy
+Norris | McTeague
+London | The Call of the Wild
+London | Martin Eden
+London | The Sea-Wolf
+Sinclair | The Jungle
+Lewis | Main Street
+Lewis | Babbitt
+Cather | My Antonia
+Cather | O Pioneers!
+Cather | Death Comes for the Archbishop
+Anderson | Winesburg, Ohio
+Dos Passos | Manhattan Transfer
+Fitzgerald | This Side of Paradise
+Fitzgerald | The Beautiful and Damned
+Hemingway | In Our Time
+Faulkner | As I Lay Dying
+Faulkner | Sartoris
+Wolfe | Look Homeward, Angel
+Toomer | Cane
+Hughes | The Weary Blues
+Larsen | Passing
+Frost | North of Boston
+Frost | A Boy's Will
+Sandburg | Chicago Poems
+Masters | Spoon River Anthology
+Stevens | Harmonium
+Williams | Spring and All
+Robinson | The Children of the Night
+O'Neill | The Emperor Jones
+O'Neill | Strange Interlude
+O'Neill | Beyond the Horizon
+Tagore | Gitanjali
+Natsume | Botchan
+Natsume | Kokoro
+Akutagawa | Rashomon
+Wu Cheng'en | Monkey
+Cao Xueqin | Dream of the Red Chamber
+Luo Guanzhong | Romance of the Three Kingdoms | *
+Shi Nai'an | Water Margin
+
+# =====================================================================
+# TIER 3 — BREADTH
+# =====================================================================
+
+# --- Philosophy ---
+Xenophon | Apology
+Aristotle | Prior Analytics
+Aristotle | Posterior Analytics
+Aristotle | Topics
+Aristotle | On Interpretation
+Aristotle | History of Animals
+Aristotle | On Generation and Corruption
+Theophrastus | Characters
+Epicurus | Letters
+Philo | Works of Philo
+Porphyry | Isagoge
+Proclus | Elements of Theology
+Iamblichus | Life of Pythagoras
+Origen | Against Celsus
+Tertullian | Apology
+Justin Martyr | First Apology
+Pseudo-Dionysius | Mystical Theology
+John Scotus Eriugena | Periphyseon
+Bonaventure | Journey of the Mind to God
+Duns Scotus | Philosophical Writings
+Ockham | Philosophical Writings
+Nicholas of Cusa | Of Learned Ignorance
+Ficino | Five Questions Concerning the Mind
+Bruno | The Expulsion of the Triumphant Beast
+Campanella | City of the Sun
+Bodin | Six Books of the Commonwealth
+Charron | Of Wisdom
+Gassendi | Syntagma
+Cudworth | True Intellectual System of the Universe
+Cumberland | Treatise of the Laws of Nature
+Pufendorf | Of the Law of Nature and Nations
+Harrington | The Commonwealth of Oceana
+Filmer | Patriarcha
+Sidney | Discourses Concerning Government
+Milton | Of Education
+Clarke | Discourse Concerning the Being and Attributes of God
+Hutcheson | Inquiry into the Original of Our Ideas of Beauty and Virtue
+Hartley | Observations on Man
+Price | Review of the Principal Questions in Morals
+Paley | Natural Theology
+Paley | Principles of Moral and Political Philosophy
+Stewart | Elements of the Philosophy of the Human Mind
+Brown | Lectures on the Philosophy of the Human Mind
+Hamilton | Lectures on Metaphysics and Logic
+Whewell | Philosophy of the Inductive Sciences
+Herschel | Preliminary Discourse on the Study of Natural Philosophy
+La Mettrie | Man a Machine
+D'Alembert | Preliminary Discourse to the Encyclopedia
+Turgot | Reflections on the Formation and Distribution of Wealth
+Quesnay | Tableau Economique
+Mably | Doubts
+Morelly | Code of Nature
+Saint-Simon | New Christianity
+Fourier | Theory of Social Organization
+Owen | A New View of Society
+Herder | Outlines of a Philosophy of the History of Man
+Jacobi | David Hume on Faith
+Schleiermacher | On Religion
+Schlegel | Lectures on the Philosophy of History
+Humboldt | The Sphere and Duties of Government
+Stirner | The Ego and His Own
+Strauss | Life of Jesus
+Renan | Life of Jesus
+Lotze | Microcosmus
+Fechner | Elements of Psychophysics
+Wundt | Outlines of Psychology
+Lange | History of Materialism | *
+Haeckel | The Riddle of the Universe
+Mach | Analysis of the Sensations
+Poincare | Science and Hypothesis
+Clifford | The Common Sense of the Exact Sciences
+Huxley | Collected Essays
+Lewes | Biographical History of Philosophy
+Windelband | History of Philosophy
+Zeller | Outlines of the History of Greek Philosophy
+Burnet | Early Greek Philosophy
+Gomperz | Greek Thinkers
+Lecky | Democracy and Liberty
+Maine | Popular Government
+Bagehot | Physics and Politics
+Bagehot | The English Constitution
+Sumner | Folkways
+Ward | Dynamic Sociology
+Tarde | Laws of Imitation
+Simmel | Philosophy of Money
+Michels | Political Parties
+Tonnies | Community and Society
+Hobhouse | Liberalism
+Hobson | Imperialism
+George | Progress and Poverty
+Bellamy | Looking Backward
+Tolstoy | What Then Must We Do?
+Thoreau | A Week on the Concord and Merrimack Rivers
+Emerson | Essays Second Series
+Emerson | Representative Men
+Emerson | The Conduct of Life
+Fuller | Woman in the Nineteenth Century
+Stanton | The Woman's Bible
+Goldman | Anarchism and Other Essays
+Gilman | Women and Economics
+Addams | Twenty Years at Hull-House
+Schiller | Letters upon the Aesthetic Education of Man
+Burke | A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful
+Lessing | The Education of the Human Race
+Coleridge | Aids to Reflection
+Mill | Three Essays on Religion
+Mill | Auguste Comte and Positivism
+Spencer | The Man Versus the State
+Spencer | Education
+Nietzsche | The Dawn of Day
+Nietzsche | Ecce Homo
+Nietzsche | The Case of Wagner
+Nietzsche | Thoughts out of Season
+Nietzsche | The Will to Power | *
+Schopenhauer | On the Fourfold Root of the Principle of Sufficient Reason
+Schopenhauer | The Wisdom of Life
+Schopenhauer | Counsels and Maxims
+Kierkegaard | Fear and Trembling
+James | Essays in Radical Empiricism
+James | The Meaning of Truth
+James | Talks to Teachers on Psychology
+Royce | The Philosophy of Loyalty
+Dewey | Reconstruction in Philosophy
+Dewey | Essays in Experimental Logic
+Santayana | Winds of Doctrine
+Santayana | Scepticism and Animal Faith
+Russell | Introduction to Mathematical Philosophy
+Russell | Principles of Social Reconstruction
+Russell | Roads to Freedom
+Whitehead | An Introduction to Mathematics
+Whitehead | The Concept of Nature
+Bergson | Introduction to Metaphysics
+Bergson | Mind-Energy
+Freud | A General Introduction to Psychoanalysis
+Freud | Psychopathology of Everyday Life
+Freud | Group Psychology and the Analysis of the Ego
+Freud | Reflections on War and Death
+Adler | The Neurotic Constitution
+Ortega y Gasset | Meditations on Quixote
+Spengler | The Decline of the West
+Ellis | The Dance of Life
+Mencken | Prejudices
+Bourne | Untimely Papers
+Montaigne | Journal of Montaigne's Travels | *
+
+# --- History ---
+Xenophon | Agesilaus
+Plutarch | On the Malice of Herodotus
+Velleius Paterculus | Compendium of Roman History
+Florus | Epitome of Roman History
+Eutropius | Abridgement of Roman History
+Cornelius Nepos | Lives of Eminent Commanders
+Lactantius | Of the Manner in Which the Persecutors Died
+Orosius | Seven Books of History against the Pagans
+Zosimus | New History
+Procopius | History of the Wars | *
+Procopius | The Buildings
+Paul the Deacon | History of the Lombards
+Nennius | History of the Britons
+Asser | Life of King Alfred
+William of Malmesbury | Chronicle of the Kings of England
+Henry of Huntingdon | Chronicle
+Matthew Paris | English History | *
+Roger of Wendover | Flowers of History | *
+Giraldus Cambrensis | Itinerary through Wales
+Jocelin of Brakelond | Chronicle
+Fulcher | Chronicle of the First Crusade
+William of Tyre | History of Deeds Done Beyond the Sea
+Ibn Battuta | Travels in Asia and Africa
+Mandeville | Travels of Sir John Mandeville
+Rubruck | Journey of William of Rubruck
+Villani | Chronicle
+Monstrelet | Chronicles of Enguerrand de Monstrelet | *
+Holinshed | Chronicles
+More | History of King Richard III
+Hall | Chronicle
+Foxe | Book of Martyrs
+Camden | Britannia
+Stow | Survey of London
+Raleigh | History of the World
+Knox | History of the Reformation in Scotland
+Sarpi | History of the Council of Trent
+Garcilaso de la Vega | Royal Commentaries of the Incas | *
+Cieza de Leon | Chronicle of Peru
+Cortes | Letters of Cortes
+Champlain | Voyages of Samuel de Champlain | *
+Smith | Generall Historie of Virginia
+Winthrop | Journal
+Mather | Magnalia Christi Americana
+Burnet | History of His Own Time | *
+Evelyn | Diary of John Evelyn | *
+Retz | Memoirs of Cardinal de Retz | *
+Sevigne | Letters of Madame de Sevigne
+Montesquieu | Considerations on the Causes of the Greatness of the Romans and Their Decline
+Hume | Natural History of Religion
+Robertson | History of Scotland
+Ferguson | History of the Progress and Termination of the Roman Republic
+Raynal | Philosophical and Political History of the Indies
+Mitford | History of Greece
+Thirlwall | History of Greece
+Niebuhr | History of Rome
+Arnold | History of Rome
+Merivale | History of the Romans under the Empire
+Hallam | View of the State of Europe during the Middle Ages
+Hallam | Constitutional History of England
+Milman | History of Latin Christianity
+Sismondi | History of the Italian Republics
+Mignet | History of the French Revolution
+Tocqueville | Recollections
+Louis Blanc | History of Ten Years
+Kinglake | Invasion of the Crimea
+Napier | History of the War in the Peninsula
+Alison | History of Europe
+Creasy | Fifteen Decisive Battles of the World
+Freeman | The Growth of the English Constitution
+Gardiner | History of England
+Symonds | Renaissance in Italy | *
+Villari | Life and Times of Machiavelli
+Villari | Life and Times of Girolamo Savonarola
+Creighton | History of the Papacy
+Gregorovius | History of the City of Rome in the Middle Ages
+Hodgkin | Italy and Her Invaders | *
+Bury | History of the Later Roman Empire
+Bury | History of Greece
+Bury | The Idea of Progress
+Dill | Roman Society in the Last Century of the Western Empire
+Rostovtzeff | Social and Economic History of the Roman Empire
+Ferrero | Greatness and Decline of Rome | *
+Fowler | Social Life at Rome in the Age of Cicero
+Mahaffy | Social Life in Greece
+Zimmern | The Greek Commonwealth
+Cumont | Oriental Religions in Roman Paganism
+Harnack | What Is Christianity?
+Maspero | History of Egypt | *
+Breasted | Ancient Times
+Breasted | History of Egypt
+Rawlinson | Seven Great Monarchies of the Ancient Eastern World | *
+Sayce | Ancient Empires of the East
+Lane | Manners and Customs of the Modern Egyptians
+Lane-Poole | History of Egypt in the Middle Ages
+Muir | Life of Mohammad
+Irving | Life of Mahomet
+Irving | Chronicle of the Conquest of Granada
+Irving | Life of George Washington | *
+Gibbon | Miscellaneous Works
+Carlyle | Oliver Cromwell's Letters and Speeches | *
+Carlyle | History of Friedrich II of Prussia | *
+Carlyle | Past and Present
+Macaulay | Lays of Ancient Rome
+Froude | Short Studies on Great Subjects
+Lecky | History of England in the Eighteenth Century | *
+Trevelyan | Garibaldi's Defence of the Roman Republic
+Trevelyan | England under the Stuarts
+Trevelyan | Life and Letters of Lord Macaulay | *
+Morley | Life of Gladstone | *
+Morley | Oliver Cromwell
+Seebohm | The English Village Community
+Vinogradoff | Villainage in England
+Rogers | Six Centuries of Work and Wages
+Toynbee | Lectures on the Industrial Revolution
+Hammond | The Village Labourer
+Webb | History of Trade Unionism
+Cunningham | Growth of English Industry and Commerce
+Mantoux | Industrial Revolution in the Eighteenth Century
+Kautsky | Foundations of Christianity
+Bax | The Peasants War in Germany
+Engels | The Peasant War in Germany
+Marx | The Civil War in France
+Lissagaray | History of the Paris Commune
+Kropotkin | The Great French Revolution
+Kropotkin | Memoirs of a Revolutionist
+Herzen | My Past and Thoughts
+Kluchevsky | History of Russia | *
+Rambaud | History of Russia | *
+Wallace | Russia
+Stephens | Incidents of Travel in Central America, Chiapas, and Yucatan | *
+Humboldt | Personal Narrative of Travels to the Equinoctial Regions of America | *
+Darwin | Voyage of the Beagle
+Lewis | History of the Expedition under the Command of Captains Lewis and Clark | *
+Parkman | A Half-Century of Conflict | *
+Parkman | Count Frontenac and New France under Louis XIV
+Parkman | The Old Regime in Canada
+Fiske | The Discovery of America | *
+Fiske | The Beginnings of New England
+Fiske | The American Revolution | *
+McMaster | History of the People of the United States
+Rhodes | History of the United States from the Compromise of 1850 | *
+Nicolay | Abraham Lincoln: A History | *
+Herndon | Herndon's Lincoln
+Davis | Rise and Fall of the Confederate Government | *
+Longstreet | From Manassas to Appomattox
+McClellan | McClellan's Own Story
+Wilson | Division and Reunion
+Wilson | Congressional Government
+Bryan | The First Battle
+Tarbell | History of the Standard Oil Company
+Steffens | The Shame of the Cities
+Washington | The Story of the Negro
+Woodson | The Education of the Negro Prior to 1861
+Williams | History of the Negro Race in America | *
+Eastman | Indian Boyhood
+Jackson | A Century of Dishonor
+Catlin | Letters and Notes on the Manners, Customs, and Condition of the North American Indians | *
+Mooney | The Ghost-Dance Religion
+Morgan | Ancient Society
+Morgan | League of the Iroquois
+Bastiat | The Law
+Schurz | Reminiscences of Carl Schurz | *
+Bismarck | Bismarck, the Man and the Statesman | *
+Treitschke | Politics
+Bernhardi | Germany and the Next War
+Grey | Twenty-Five Years
+Lansing | The Peace Negotiations
+Wilson | Fourteen Points
+Gibbs | Now It Can Be Told
+Buchan | History of the Great War
+Lawrence | Seven Pillars of Wisdom
+Churchill | The World Crisis
+Okakura | The Ideals of the East
+Murdoch | History of Japan | *
+Griffis | The Mikado's Empire
+Hearn | Japan: An Attempt at Interpretation
+Smith | Chinese Characteristics
+Williams | The Middle Kingdom | *
+Giles | History of Chinese Literature
+Elphinstone | History of India
+Mill | History of British India | *
+Dutt | Economic History of India
+Naoroji | Poverty and Un-British Rule in India
+Tod | Annals and Antiquities of Rajasthan | *
+Bernier | Travels in the Mogul Empire
+Babur | Memoirs of Zehir-ed-Din Muhammed Baber
+Abul Fazl | Akbarnama
+Livingstone | Missionary Travels and Researches in South Africa
+Stanley | Through the Dark Continent | *
+Burton | The Lake Regions of Central Africa
+Park | Travels in the Interior of Africa
+Kingsley | Travels in West Africa
+Morel | Red Rubber
+Casement | Report on the Congo
+Doughty | Travels in Arabia Deserta | *
+Burckhardt | Travels in Arabia
+Lane | Arabian Society in the Middle Ages
+Browne | Literary History of Persia
+
+# --- Literature ---
+Homer | Batrachomyomachia
+Callimachus | Hymns and Epigrams
+Bion | Idylls of Bion and Moschus
+Anonymous | Greek Anthology | *
+Aesop | Aesop's Fables
+Heliodorus | Aethiopica
+Achilles Tatius | Leucippe and Clitophon
+Lucan | Pharsalia
+Statius | Thebaid
+Statius | Silvae
+Persius | Satires
+Propertius | Elegies
+Tibullus | Elegies
+Ennius | Fragments
+Valerius Flaccus | Argonautica
+Silius Italicus | Punica
+Claudian | Works of Claudian
+Ausonius | Works of Ausonius
+Prudentius | Psychomachia
+Pliny | Letters of Pliny the Younger
+Pliny | Natural History | *
+Aulus Gellius | Attic Nights
+Macrobius | Saturnalia
+Athenaeus | Deipnosophists | *
+Longinus | On the Sublime
+Quintilian | Institutes of Oratory | *
+Demosthenes | Orations of Demosthenes | *
+Isocrates | Orations
+Lysias | Orations
+Anonymous | Gesta Romanorum
+Anonymous | Pearl
+Anonymous | The Cloud of Unknowing
+Julian of Norwich | Revelations of Divine Love
+Kempe | The Book of Margery Kempe
+Christine de Pizan | The Book of the City of Ladies
+Lydgate | Siege of Thebes
+Henryson | Testament of Cresseid
+Dunbar | Poems of William Dunbar
+Skelton | Poetical Works
+Wyatt | Poems
+Surrey | Poems
+Lyly | Euphues
+Greene | Friar Bacon and Friar Bungay
+Nashe | The Unfortunate Traveller
+Deloney | Jack of Newbury
+Dekker | The Shoemaker's Holiday
+Heywood | A Woman Killed with Kindness
+Beaumont | The Knight of the Burning Pestle
+Massinger | A New Way to Pay Old Debts
+Tourneur | The Revenger's Tragedy
+Chapman | Bussy D'Ambois
+Drayton | Poly-Olbion
+Daniel | Delia
+Campion | Poems
+Herrick | Hesperides
+Vaughan | Silex Scintillans
+Crashaw | Steps to the Temple
+Traherne | Centuries of Meditations
+Lovelace | Lucasta
+Suckling | Poems
+Waller | Poems
+Cowley | Poems
+Butler | Hudibras
+Rochester | Poems
+Taylor | Holy Living
+Hooker | Of the Laws of Ecclesiastical Polity | *
+Fuller | The Worthies of England
+Aubrey | Brief Lives
+Bunyan | Grace Abounding to the Chief of Sinners
+Dryden | Essay of Dramatic Poesy
+Dryden | Fables Ancient and Modern
+Otway | Venice Preserved
+Etherege | The Man of Mode
+Vanbrugh | The Relapse
+Farquhar | The Beaux' Stratagem
+Steele | The Tatler
+Prior | Poems
+Thomson | The Seasons
+Young | Night Thoughts
+Collins | Odes
+Cowper | The Task
+Crabbe | The Village
+Chatterton | Poems
+Macpherson | Poems of Ossian
+Percy | Reliques of Ancient English Poetry | *
+Smart | A Song to David
+Johnson | Dictionary of the English Language
+Johnson | Journey to the Western Islands of Scotland
+Boswell | Journal of a Tour to the Hebrides
+Burney | Evelina
+Burney | Cecilia
+Edgeworth | Castle Rackrent
+Edgeworth | Belinda
+Godwin | Caleb Williams
+Inchbald | A Simple Story
+Hays | Memoirs of Emma Courtney
+Smith | The Old Manor House
+Maturin | Melmoth the Wanderer
+Hogg | Private Memoirs and Confessions of a Justified Sinner
+Galt | Annals of the Parish
+Peacock | Nightmare Abbey
+Peacock | Headlong Hall
+Moore | Lalla Rookh
+Southey | Life of Nelson
+Hunt | Autobiography of Leigh Hunt
+Landor | Imaginary Conversations
+Clare | Poems
+Hood | Poems
+Beddoes | Death's Jest-Book
+Hemans | Poems
+Disraeli | Sybil
+Disraeli | Coningsby
+Bulwer-Lytton | The Last Days of Pompeii
+Kingsley | Alton Locke
+Kingsley | Westward Ho!
+Reade | The Cloister and the Hearth
+Marryat | Mr. Midshipman Easy
+Borrow | Lavengro
+Borrow | The Bible in Spain
+Kinglake | Eothen
+Macaulay | Essays
+FitzGerald | Rubaiyat of Omar Khayyam
+Clough | Poems
+Patmore | The Angel in the House
+Meredith | Modern Love
+Meredith | Diana of the Crossways
+Meredith | The Ordeal of Richard Feverel
+Trollope | Phineas Finn
+Trollope | The Eustace Diamonds
+Trollope | Doctor Thorne
+Trollope | Framley Parsonage
+Trollope | The Small House at Allington
+Trollope | The Last Chronicle of Barset
+Trollope | Can You Forgive Her?
+Trollope | The Prime Minister
+Eliot | Felix Holt, the Radical
+Eliot | Romola
+Eliot | Scenes of Clerical Life
+Collins | No Name
+Collins | Armadale
+Le Fanu | Uncle Silas
+Le Fanu | In a Glass Darkly
+Braddon | Lady Audley's Secret
+Wood | East Lynne
+Oliphant | Miss Marjoribanks
+Yonge | The Heir of Redclyffe
+Kingsley | The Water-Babies
+MacDonald | Phantastes
+MacDonald | At the Back of the North Wind
+Lear | Book of Nonsense
+Hughes | Tom Brown's School Days
+Blackmore | Lorna Doone
+Hardy | The Woodlanders
+Hardy | Under the Greenwood Tree
+Hardy | A Pair of Blue Eyes
+Hardy | Wessex Tales
+Hardy | Poems of the Past and the Present
+Stevenson | The Master of Ballantrae
+Stevenson | Weir of Hermiston
+Stevenson | A Child's Garden of Verses
+Haggard | King Solomon's Mines
+Haggard | She
+Doyle | The Hound of the Baskervilles
+Doyle | A Study in Scarlet
+Kipling | Plain Tales from the Hills
+Kipling | Barrack-Room Ballads
+Kipling | Captains Courageous
+Kipling | Just So Stories
+Gissing | The Odd Women
+Gissing | The Private Papers of Henry Ryecroft
+Schreiner | The Story of an African Farm
+Grand | The Heavenly Twins
+Moore | A Mummer's Wife
+Jerome | Three Men in a Boat
+Grossmith | The Diary of a Nobody
+Beerbohm | Zuleika Dobson
+Saki | The Chronicles of Clovis
+Bennett | The Old Wives' Tale
+Bennett | Clayhanger
+Galsworthy | The Man of Property
+Galsworthy | The Forsyte Saga
+Galsworthy | Strife
+Wells | Kipps
+Wells | The History of Mr. Polly
+Wells | Ann Veronica
+Wells | The Invisible Man
+Wells | The First Men in the Moon
+Chesterton | The Napoleon of Notting Hill
+Chesterton | The Innocence of Father Brown
+Chesterton | Heretics
+Belloc | The Path to Rome
+Kenneth Grahame | The Wind in the Willows
+Milne | Winnie-the-Pooh
+Nesbit | The Railway Children
+Burnett | The Secret Garden
+Montgomery | Anne of Green Gables
+Buchan | The Thirty-Nine Steps
+Conrad | Chance
+Conrad | The Shadow-Line
+Conrad | Youth
+Conrad | Almayer's Folly
+Conrad | An Outcast of the Islands
+Ford | Parade's End
+Lawrence | Aaron's Rod
+Lawrence | Kangaroo
+Lawrence | The Plumed Serpent
+Lawrence | Lady Chatterley's Lover
+Lawrence | Studies in Classic American Literature
+Woolf | Night and Day
+Woolf | Monday or Tuesday
+Woolf | The Common Reader
+Richardson | Pointed Roofs
+Sinclair | Mary Olivier
+Mansfield | Bliss
+Mansfield | In a German Pension
+West | The Return of the Soldier
+Strachey | Elizabeth and Essex
+Firbank | Valmouth
+Huxley | Antic Hay
+Huxley | Those Barren Leaves
+Waugh | Decline and Fall
+Waugh | Vile Bodies
+Bowen | The Hotel
+Green | Living
+Powys | Mr. Weston's Good Wine
+Hall | The Well of Loneliness
+Garnett | Lady into Fox
+Yeats | The Celtic Twilight
+Yeats | Responsibilities
+Yeats | Cathleen ni Houlihan
+Gregory | Gods and Fighting Men
+O'Casey | Juno and the Paycock
+Stephens | The Crock of Gold
+Moore | Hail and Farewell
+De la Mare | The Listeners
+Hardy | The Dynasts
+Bridges | The Testament of Beauty
+Masefield | Salt-Water Ballads
+Thomas | Poems by Edward Thomas
+Rosenberg | Poems
+Lowell | Sword Blades and Poppy Seed
+H.D. | Sea Garden
+Moore | Observations
+Cummings | Tulips and Chimneys
+Millay | Renascence
+Crane | White Buildings
+Teasdale | Rivers to the Sea
+Lindsay | The Congo and Other Poems
+Jeffers | Tamar
+McKay | Harlem Shadows
+Cullen | Color
+Johnson | The Autobiography of an Ex-Colored Man
+Chesnutt | The Conjure Woman
+Chesnutt | The Marrow of Tradition
+Dunbar | Lyrics of Lowly Life
+Harper | Iola Leroy
+Wilson | Our Nig
+Brown | Clotel
+Hurston | Spunk
+Fauset | Plum Bun
+Brockden Brown | Wieland
+Brackenridge | Modern Chivalry
+Irving | A History of New York
+Irving | The Alhambra
+Cooper | The Pioneers
+Cooper | The Prairie
+Cooper | The Spy
+Simms | The Yemassee
+Poe | The Narrative of Arthur Gordon Pym
+Hawthorne | Mosses from an Old Manse
+Hawthorne | The Marble Faun
+Melville | Omoo
+Melville | Redburn
+Melville | White-Jacket
+Melville | Pierre
+Melville | Israel Potter
+Melville | The Piazza Tales
+Longfellow | The Song of Hiawatha
+Longfellow | Evangeline
+Whittier | Snow-Bound
+Lowell | The Biglow Papers
+Holmes | The Autocrat of the Breakfast-Table
+Dana | Two Years Before the Mast
+Fuller | Summer on the Lakes
+Alcott | Work
+Jewett | The Country of the Pointed Firs
+Freeman | A New England Nun
+Harte | The Luck of Roaring Camp
+Bierce | Tales of Soldiers and Civilians
+Bierce | The Devil's Dictionary
+Twain | Roughing It
+Twain | A Tramp Abroad
+Twain | The Prince and the Pauper
+Twain | The Mysterious Stranger
+Twain | The Man That Corrupted Hadleyburg
+Howells | A Hazard of New Fortunes
+Howells | A Modern Instance
+James | The American
+James | Roderick Hudson
+James | The Princess Casamassima
+James | The Spoils of Poynton
+James | What Maisie Knew
+James | The Aspern Papers
+Adams | Mont-Saint-Michel and Chartres
+Adams | Democracy
+Bellamy | Equality
+Cable | The Grandissimes
+Garland | Main-Travelled Roads
+Frederic | The Damnation of Theron Ware
+Norris | The Octopus
+Norris | The Pit
+Crane | The Open Boat
+Wharton | The Custom of the Country
+Wharton | Summer
+Glasgow | Barren Ground
+Cather | The Song of the Lark
+Cather | One of Ours
+Cather | A Lost Lady
+Cather | The Professor's House
+Dreiser | Jennie Gerhardt
+Dreiser | The Financier
+Dreiser | The Titan
+London | White Fang
+London | The Iron Heel
+London | The People of the Abyss
+London | John Barleycorn
+Sinclair | Oil!
+Lewis | Arrowsmith
+Lewis | Elmer Gantry
+Lewis | Dodsworth
+Tarkington | The Magnificent Ambersons
+Anderson | Poor White
+Lardner | How to Write Short Stories
+Stein | Three Lives
+Stein | Tender Buttons
+Fitzgerald | Flappers and Philosophers
+Fitzgerald | Tales of the Jazz Age
+Fitzgerald | All the Sad Young Men
+Hemingway | Men Without Women
+Faulkner | Soldiers' Pay
+Faulkner | Mosquitoes
+Dos Passos | Three Soldiers
+Cabell | Jurgen
+Hergesheimer | Java Head
+Wylie | The Venetian Glass Nephew
+Loos | Gentlemen Prefer Blondes
+Hammett | Red Harvest
+Wilder | The Bridge of San Luis Rey
+Rolvaag | Giants in the Earth
+Yezierska | Bread Givers
+Cahan | The Rise of David Levinsky
+O'Neill | Desire Under the Elms
+O'Neill | The Hairy Ape
+O'Neill | Anna Christie
+Glaspell | Trifles
+Rice | The Adding Machine
+Gilman | Herland
+Ruiz de Alarcon | The Truth Suspected
+Quevedo | The Life of the Swindler
+Gracian | The Art of Worldly Wisdom
+Tirso de Molina | The Trickster of Seville
+Isaacs | Maria
+Hernandez | Martin Fierro
+Sarmiento | Facundo
+Marti | Selected Writings
+Dario | Selected Poems
+Azuela | The Underdogs
+Rizal | Noli Me Tangere
+Rizal | El Filibusterismo
+Eca de Queiroz | The Crime of Father Amaro
+Eca de Queiroz | Cousin Basilio
+Garrett | Travels in My Homeland
+Alfieri | Tragedies
+Goldoni | The Servant of Two Masters
+Gozzi | Turandot
+Foscolo | Last Letters of Jacopo Ortis
+Fogazzaro | The Patriot
+Deledda | After the Divorce
+Svevo | Confessions of Zeno
+Collodi | Pinocchio
+De Amicis | Heart
+Mistral | Mireio
+Gautier | Mademoiselle de Maupin
+Nerval | Sylvie
+Vigny | Cinq-Mars
+Lamartine | Graziella
+Sainte-Beuve | Portraits
+Goncourt | Germinie Lacerteux
+Fromentin | Dominique
+Erckmann-Chatrian | The Conscript
+Loti | An Iceland Fisherman
+Barbusse | Under Fire
+Alain-Fournier | The Wanderer
+Romain Rolland | Jean-Christophe | *
+Mallarme | Poems
+Maeterlinck | Pelleas and Melisande
+Maeterlinck | The Blue Bird
+Maeterlinck | The Life of the Bee
+Claudel | The Tidings Brought to Mary
+Radiguet | The Devil in the Flesh
+Cocteau | The Holy Terrors
+Schnitzler | The Road to the Open
+Hofmannsthal | The Lord Chandos Letter
+Wassermann | The World's Illusion
+Feuchtwanger | Jew Suss
+Zweig | Amok
+Doblin | Berlin Alexanderplatz
+Grillparzer | The Poor Fiddler
+Stifter | Indian Summer
+Eichendorff | Memoirs of a Good-for-Nothing
+Chamisso | Peter Schlemihl
+Tieck | Puss in Boots
+Jean Paul | Titan
+Wieland | Oberon
+Klopstock | The Messiah
+Holderlin | Hyperion
+Buchner | Woyzeck
+Buchner | Danton's Death
+Hebbel | Maria Magdalena
+Freytag | Debit and Credit
+Raabe | The Hunger Pastor
+Sudermann | Dame Care
+Heyse | L'Arrabiata
+Scheffel | Ekkehard
+Spyri | Heidi
+Busch | Max and Moritz
+Saltykov | The Golovlyov Family
+Leskov | Lady Macbeth of Mtsensk
+Herzen | Who Is to Blame?
+Chernyshevsky | What Is to Be Done?
+Garshin | The Signal
+Korolenko | The Blind Musician
+Kuprin | The Duel
+Bunin | The Gentleman from San Francisco
+Sologub | The Little Demon
+Artsybashev | Sanine
+Zamyatin | We
+Babel | Red Cavalry
+Bulgakov | The White Guard
+Blok | The Twelve
+Mickiewicz | Pan Tadeusz
+Prus | The Pharaoh
+Reymont | The Peasants | *
+Sienkiewicz | With Fire and Sword
+Jokai | Timar's Two Worlds
+Madach | The Tragedy of Man
+Bjornson | Synnove Solbakken
+Kielland | Garman and Worse
+Lie | The Family at Gilje
+Undset | Kristin Lavransdatter | *
+Bang | Tine
+Pontoppidan | Lucky Per
+Nexo | Pelle the Conqueror
+Couperus | Footsteps of Fate
+Multatuli | Max Havelaar
+Conscience | The Lion of Flanders
+De Coster | The Legend of Ulenspiegel
+Lagerlof | The Wonderful Adventures of Nils
+Strindberg | The Red Room
+Heidenstam | The Charles Men
+Ibn Tufail | The Improvement of Human Reason
+Nizami | Layla and Majnun
+Attar | The Conference of the Birds
+Jami | Yusuf and Zulaikha
+Anonymous | Hitopadesa
+Anonymous | Vikram and the Vampire
+Sudraka | The Little Clay Cart
+Jayadeva | Gita Govinda
+Kabir | Songs of Kabir
+Tulsidas | Ramcharitmanas
+Tagore | The Home and the World
+Tagore | The Gardener
+Tagore | Chitra
+Chatterjee | Anandamath
+Anonymous | The Book of Songs
+Li Po | Poems
+Tu Fu | Poems
+Wu Ching-tzu | The Scholars
+Pu Songling | Strange Stories from a Chinese Studio
+Lu Xun | The True Story of Ah Q
+Sei Shonagon | The Pillow-Book
+Anonymous | The Tale of the Heike
+Kenko | Essays in Idleness
+Chomei | An Account of My Hut
+Basho | Narrow Road to the Deep North
+Chikamatsu | Plays
+Ihara Saikaku | Five Women Who Loved Love
+Ozaki | The Gold Demon
+Mori Ogai | The Wild Geese
+Tokutomi | Nami-ko
+Anonymous | Kojiki
+Anonymous | Nihongi
+Anonymous | Popol Vuh
+Anonymous | Sundiata
+Anonymous | Kebra Nagast
+Anonymous | Tales of the Arabian Nights | *

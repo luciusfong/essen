@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3efe6">
+<title>Essentials · 間</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- first-run: build the library from essentials.txt + the Gutenberg catalogue -->
+<section id="setup" class="view">
+  <div class="setup-in">
+    <div class="enso"></div>
+    <h1>Essentials</h1>
+    <p class="muted">Philosophy · History · Literature</p>
+    <p id="setupMsg" class="setup-msg">Preparing the library…</p>
+    <div class="setup-bar"><i id="setupBar"></i></div>
+    <button id="setupRetry" class="txtbtn" hidden>Try again</button>
+  </div>
+</section>
+
+<!-- library -->
+<section id="library" class="view" hidden>
+  <header class="lib-head">
+    <div class="lib-top">
+      <span class="mark"><span class="e"></span>Essentials</span>
+      <button id="themeBtn" class="iconbtn" title="Light / dark" aria-label="Toggle dark mode">◐</button>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="Philosophy" class="on">Philosophy</button>
+      <button data-tab="History">History</button>
+      <button data-tab="Literature">Literature</button>
+      <button data-tab="Bookmarks">Saved</button>
+    </nav>
+    <input id="filter" type="search" placeholder="Filter authors or titles" autocomplete="off">
+  </header>
+  <div id="libScroll" class="lib-scroll">
+    <div id="continue"></div>
+    <div id="list"></div>
+  </div>
+</section>
+
+<!-- reader -->
+<section id="reader" class="view" hidden>
+  <header class="rd-head" id="rdHead">
+    <button id="backBtn" class="iconbtn" aria-label="Back to library">‹</button>
+    <div class="rd-title"><b id="rdTitle"></b><small id="rdAuthor"></small></div>
+    <button id="bmListBtn" class="iconbtn" aria-label="Bookmarks in this book">☰</button>
+    <button id="bmBtn" class="iconbtn" aria-label="Bookmark this place">☆</button>
+    <button id="fontBtn" class="iconbtn" aria-label="Text size">Aa</button>
+  </header>
+  <div id="rdScroll" class="rd-scroll"><article id="rdText" class="rd-text"></article></div>
+  <div id="rdLoading" class="rd-loading" hidden>Opening…</div>
+  <!-- the only scroll control: a progress bar you can tap or drag -->
+  <div id="prog" class="prog" role="slider" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100">
+    <div class="prog-track"><i id="progFill"></i></div>
+    <span id="progPct" class="prog-pct">0%</span>
+  </div>
+  <!-- panels -->
+  <div id="fontPanel" class="panel" hidden>
+    <button data-fs="-1" class="txtbtn">A−</button>
+    <button data-fs="1" class="txtbtn">A+</button>
+    <button id="themeBtn2" class="txtbtn">Light / dark</button>
+    <button id="rmFileBtn" class="txtbtn" hidden>Remove this file</button>
+    <label class="langpick">Translate to <select id="trLang"></select></label>
+  </div>
+  <div id="trChip" class="tr-chip" hidden><button id="hlDo">Highlight</button><i></i><button id="trDo">Translate</button></div>
+  <div id="trSheet" class="tr-sheet" hidden>
+    <button id="trClose" class="iconbtn tr-close" aria-label="Close">×</button>
+    <q id="trSrc"></q>
+    <p id="trOut"></p>
+    <small class="tr-by">Translation by MyMemory</small>
+  </div>
+  <div id="bmPanel" class="panel panel-list" hidden></div>
+</section>
+
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

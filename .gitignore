@@ -1,0 +1,16 @@
+gutenberg_books/
+build/
+dist/
+installer_out/
+__pycache__/
+*.spec
+*.log
+*.exe
+app_preview.png
+android/build/
+
+# signing key for the Android app: keep it private, never commit
+*.keystore
+*.jks
+*.idsig
+gutenberg-downloader-main.zip
